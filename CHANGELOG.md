@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-11-30]
+
+### Added
+- [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) — Maarten Grootendorst's illustrated comparison of four open-source agent harnesses (Pi, OpenCode, Hermes, OpenClaw) (LLMs & AI Agents > Guides & Articles)
+
 ## [2026-10-02]
 
 ### Added
