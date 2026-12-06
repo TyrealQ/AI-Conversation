@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-12-06]
+
+### Added
+- [The Slop Machine Is a Great Editor](https://felixrieseberg.com/the-slop-machine-is-a-great-editor/) — Felix Rieseberg's essay on using LLMs as editors of human-written drafts (LLMs & AI Agents > Guides & Articles)
+
 ## [2026-11-30]
 
 ### Added

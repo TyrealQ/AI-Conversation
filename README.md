@@ -145,6 +145,7 @@ This repository contains resources for the talk "Applied AI in Sport Management,
 | [Obsidian AI Orange Book](https://github.com/alchaincyf/obsidian-ai-orange-book) | A guidebook on pairing Obsidian with Claude Code to rebuild a "second brain" using AI (橙皮书系列). |
 | [Build a Multi-Agent System (Hands On AI)](https://www.youtube.com/watch?v=rHtRWyxVQps) | A Google Cloud Tech video walking through a multi-agent system built with the Agent Development Kit (ADK) and Model Context Protocol (MCP), covering tool exposure through an MCP server, workflow agents, and orchestration across agents. |
 | [A Visual Guide to Agent Harnesses](https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses) | Maarten Grootendorst's illustrated walkthrough of the software around an LLM agent (prompt building, tool calls, sessions, memory, and subagents), comparing Pi, OpenCode, Hermes, and OpenClaw. |
+| [The Slop Machine Is a Great Editor](https://felixrieseberg.com/the-slop-machine-is-a-great-editor/) | Felix Rieseberg's essay arguing that LLMs work better as editors than as authors, with a writing workflow that uses a model as thought partner, structure proposer, and copy editor while the writer keeps the drafting. |
 
 ### Research Tools & Platforms
 
@@ -201,4 +202,4 @@ For questions, please reach out through:
 - tyqian@iu.edu
 
 ---
-Last updated: November, 2026
+Last updated: December, 2026
