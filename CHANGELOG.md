@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2026-12-30]
+
+### Added
+- [Sports Analytics Pedagogy](https://ryurko.github.io/sports-analytics-pedagogy/) — searchable catalog of college and university sports analytics courses by Ron Yurko, Amanda Glazer, and Scott Powers (Teaching & Learning > Courses & Slides)
+
 ## [2026-12-06]
 
 ### Added

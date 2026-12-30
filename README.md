@@ -182,6 +182,7 @@ This repository contains resources for the talk "Applied AI in Sport Management,
 | [Learning How to Learn](https://www.coursera.org/learn/learning-how-to-learn) | A course on effective learning techniques and mental tools for mastering tough subjects. |
 | [Advertising Measurement](https://kennethcwilbur.github.io/mgta451mktg/2025mgta451-2-Advertising-Measurement.html#/title-slide) | This slide deck is designed by Kenneth Wilbur for advertising measurement, organized for MS-Business Analytics students without marketing experience. |
 | [slideland.tech](https://www.slideland.tech/docs/en) | Slideland is a website and digital library that showcases various presentation slide designs. |
+| [Sports Analytics Pedagogy](https://ryurko.github.io/sports-analytics-pedagogy/) | A searchable catalog of college and university sports analytics courses, with companion books and data pages, maintained by Ron Yurko, Amanda Glazer, and Scott Powers. |
 
 #### YouTube Channels
 | Name                                               | Description                                                                                      |
