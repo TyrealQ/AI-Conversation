@@ -7,6 +7,13 @@ All notable changes to this project will be documented in this file.
 ### Added
 - [Sports Analytics Pedagogy](https://ryurko.github.io/sports-analytics-pedagogy/) — searchable catalog of college and university sports analytics courses by Ron Yurko, Amanda Glazer, and Scott Powers (Teaching & Learning > Courses & Slides)
 
+### Changed
+- `AI-Ethics/README.md` now links Pan et al. 2024, Tamkin et al. 2025, and Yang et al. 2024 to arXiv instead of storing the PDFs, whose license does not allow redistribution
+- The image classification example in `Basic_Multimodal.ipynb` uses a CC0 ballpark photo, now included in the folder, with predictions rerun to match
+
+### Fixed
+- "Open In Colab" links in all three notebooks, which had pointed to old folder names and returned 404
+
 ## [2026-12-06]
 
 ### Added

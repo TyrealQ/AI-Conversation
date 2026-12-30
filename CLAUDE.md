@@ -11,8 +11,10 @@ Educational repository for the talk "Applied AI in Sport Management" by Tyreal Q
 ```
 Basic-NLP/Basic_NLP.ipynb          — Sentiment analysis, NER, summarization, topic modeling
 Basic-Multimodal/Basic_Multimodal.ipynb — Image classification, speech recognition
+Basic-Multimodal/BaseballFoods.png — CC0 sample image the notebook loads by raw GitHub URL
 LLM-Implementation/LLM_Implementation.ipynb — OpenAI API: ABSA, TGL classification, Scholar extraction
-AI-Ethics/                         — 8 research PDFs on hallucinations, bias, privacy, trust
+AI-Ethics/                         — 5 openly licensed research PDFs, plus arXiv links to
+                                     papers that may not be redistributed
 README.md                          — Overview → Tutorials → Hands-On Portfolio →
                                      Learning Journey → Contact
                                      (Learning Journey: Programming Fundamentals →
@@ -32,7 +34,7 @@ Each directory has its own README.md describing that section.
 
 **Target environment**: Google Colab (Python 3.11, Linux). Notebooks use `!pip install` inline — no `requirements.txt` or `pyproject.toml` exists.
 
-**No tooling**: there is no build, test, lint, or CI configuration and no `.gitignore`. Nothing runs locally; verification means opening the notebook in Colab.
+**No tooling**: there is no build, test, lint, or CI configuration. Nothing runs locally; verification means opening the notebook in Colab.
 
 **Local file references**: Notebooks reference Google Drive paths (`/content/drive/MyDrive/...`) for images, audio files, Excel data, and output files. These paths won't resolve outside Colab with a mounted Drive.
 
@@ -54,6 +56,8 @@ Each directory has its own README.md describing that section.
 **Notebook outputs are committed.** `Basic_Multimodal.ipynb` is about 1.5 MB, mostly base64 image output, so notebook diffs are very large. Do not strip outputs to shrink a diff without asking; the rendered outputs are the teaching material.
 
 **README resource links.** Every resource is a table row beginning `| [`; the dashboard counts rows by that pattern, so a link written any other way silently drops out of the tally. Links must carry an explicit `https://` scheme or GitHub renders them as relative paths and they return 404.
+
+**AI-Ethics licensing.** Store a PDF only when it carries an open license such as CC BY. The default arXiv license does not allow third parties to redistribute, so link those papers to their arXiv page instead.
 
 **AI-Ethics filenames.** PDFs follow `1 Author et al. Year_Title.pdf`. The leading `1 ` is part of the convention, and the spaces mean the paths need quoting in shell commands.
 

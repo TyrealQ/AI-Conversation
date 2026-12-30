@@ -118,7 +118,14 @@ Read the first page of the PDF to get the authors, year, and exact title.
 Download filenames are usually meaningless. `pdftotext -f 1 -l 1 "file.pdf" -`
 is the quickest way. For a preprint, use the year printed on the title page.
 
-Copy the PDF into `AI-Ethics/` under the existing convention,
+Check the license before storing anything, because this repository is public.
+Store the PDF only if it carries an open license such as CC BY (the arXiv
+abstract page links the license). Otherwise, including under the default arXiv
+license, do not copy the file: add the table row below with the arXiv or
+publisher URL as its link. Also check the page margins for a download stamp
+naming a person or an IP address, and use a clean copy if there is one.
+
+If the license allows it, copy the PDF into `AI-Ethics/` under the existing convention,
 `1 Author et al. Year_Title.pdf`. The leading `1 ` is part of the convention.
 Quote the path in every shell command, since these filenames contain spaces.
 
@@ -192,7 +199,7 @@ than assuming.
 
 Update the Repository Structure block only when a directory or notebook was
 added, removed, or renamed. Update the PDF count in the `AI-Ethics/` line
-whenever you file a paper. Adding a resource link changes nothing in CLAUDE.md.
+whenever you store a PDF. Adding a resource link changes nothing in CLAUDE.md.
 
 ## Step 7: Run the dashboard checks
 
@@ -208,7 +215,7 @@ Two things the alerts will not tell you, so check them yourself:
   a new link, and unchanged for a move. If it did not move, the row is not in
   the `| [` form and has silently dropped out of the tally.
 - For a paper, the PDF count it prints should equal the number of rows in the
-  Papers table of `AI-Ethics/README.md`. A mismatch means the intake stopped
+  Papers table of `AI-Ethics/README.md` that link to a local `./` file. A mismatch means the intake stopped
   halfway.
 
 If `jq` is missing the pipeline prints nothing rather than failing, so empty

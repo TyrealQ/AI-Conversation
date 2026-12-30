@@ -5,3 +5,6 @@ Basic_Multimodal.ipynb provides a collection of code and guides for **multimodal
 ## Features
 - **Image Classification**: Identify objects in an image using a pre-trained model.
 - **Speech Recognition**: Convert speech to text using a pre-trained model.
+
+## Sample Image
+`BaseballFoods.png` is resized from [a photo taken at Oracle Park](https://commons.wikimedia.org/wiki/File:Oracle_Park_-_August_2025_-_Sarah_Stierch_-_14.jpg) by Missvain, released under CC0. To run the Google Drive example, upload it to `Images/` in your Drive.

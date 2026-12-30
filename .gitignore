@@ -1,0 +1,9 @@
+# Private Claude Code settings
+.claude/settings.local.json
+
+# Credentials
+.env
+
+# System and editor files
+.DS_Store
+.ipynb_checkpoints/
